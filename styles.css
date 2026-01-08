@@ -1,0 +1,544 @@
+/* 
+   Kalakar - Luxury Brand Theme 
+   Style Sheet
+*/
+
+:root {
+    /* Color Palette */
+    --color-bg: #F9F8F4; /* Ivory/Warm White */
+    --color-text-main: #1A1A1A; /* Soft Black */
+    --color-text-muted: #555555;
+    --color-accent-blue: #1A237E; /* Royal Blue */
+    --color-accent-maroon: #4A0E0E; /* Deep Maroon */
+    --color-gold: #C5A059; /* Subtle Gold for accents */
+    --color-white: #FFFFFF;
+    
+    /* Typography */
+    --font-heading: 'Cormorant Garamond', serif;
+    --font-body: 'Montserrat', sans-serif;
+    
+    /* Spacing */
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 2rem;
+    --spacing-lg: 4rem;
+    --spacing-xl: 8rem;
+    
+    /* Transitions */
+    --transition-smooth: all 0.4s ease;
+}
+
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--color-bg);
+    color: var(--color-text-main);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--color-text-main);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: var(--transition-smooth);
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-sm);
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 12px 32px;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: var(--transition-smooth);
+    font-weight: 500;
+}
+
+.btn-primary {
+    background-color: var(--color-text-main);
+    color: var(--color-white);
+    border-color: var(--color-text-main);
+}
+
+.btn-primary:hover {
+    background-color: transparent;
+    color: var(--color-text-main);
+}
+
+.btn-light {
+    background-color: var(--color-white);
+    color: var(--color-text-main);
+    border-color: var(--color-white);
+}
+
+.btn-light:hover {
+    background-color: transparent;
+    color: var(--color-white);
+    border-color: var(--color-white);
+}
+
+.btn-block {
+    display: block;
+    width: 100%;
+    text-align: center;
+}
+
+/* Navigation */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(249, 248, 244, 0.95);
+    padding: var(--spacing-sm) 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.nav-links {
+    display: flex;
+    gap: var(--spacing-md);
+}
+
+.nav-links a {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--color-text-main);
+}
+
+.nav-links a:hover {
+    color: var(--color-gold);
+}
+
+.btn-nav {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 1px solid var(--color-text-main);
+    padding-bottom: 2px;
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    width: 100%;
+    background-color: #dcdcdc; /* Fallback */
+    background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)); /* Placeholder for hero image */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+/* Simulating a luxury hero image background with CSS gradient */
+.hero {
+    background: linear-gradient(135deg, #e0e0e0 0%, #f5f5f5 100%);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+}
+
+.hero-title {
+    font-size: 4rem;
+    margin-bottom: var(--spacing-sm);
+    font-weight: 300;
+    letter-spacing: -1px;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    margin-bottom: var(--spacing-md);
+    font-weight: 300;
+    color: var(--color-text-muted);
+}
+
+/* Sections General */
+.section {
+    padding: var(--spacing-xl) 0;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    margin-bottom: var(--spacing-md);
+    font-weight: 400;
+}
+
+.section-subtitle {
+    font-size: 1.1rem;
+    color: var(--color-text-muted);
+    margin-bottom: var(--spacing-lg);
+    font-family: var(--font-body);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* Brand Story */
+.brand-story {
+    background-color: var(--color-white);
+    text-align: center;
+}
+
+.story-content {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.section-text {
+    font-size: 1.1rem;
+    color: var(--color-text-muted);
+    margin-bottom: var(--spacing-sm);
+    line-height: 1.8;
+}
+
+/* Product Showcase */
+.product-showcase {
+    background-color: var(--color-bg);
+}
+
+.product-display {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-lg);
+    align-items: center;
+}
+
+.product-image-container {
+    position: relative;
+    height: 600px;
+    background-color: #eee;
+    overflow: hidden;
+}
+
+.product-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.6s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255,255,255,0.5);
+    font-family: var(--font-heading);
+    font-size: 2rem;
+}
+
+.product-image.active {
+    opacity: 1;
+}
+
+.product-info {
+    padding: var(--spacing-md);
+}
+
+.product-name {
+    font-size: 2.5rem;
+    margin-bottom: var(--spacing-xs);
+}
+
+.product-price {
+    font-size: 1.5rem;
+    color: var(--color-text-muted);
+    margin-bottom: var(--spacing-md);
+    font-family: var(--font-body);
+}
+
+.product-description {
+    margin-bottom: var(--spacing-md);
+    color: var(--color-text-muted);
+}
+
+.color-selection {
+    margin-bottom: var(--spacing-md);
+}
+
+.color-label {
+    display: block;
+    margin-bottom: var(--spacing-xs);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.color-options {
+    display: flex;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-xs);
+}
+
+.color-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.color-btn:hover {
+    transform: scale(1.1);
+}
+
+.color-btn.active {
+    border-color: var(--color-text-main);
+    transform: scale(1.1);
+    box-shadow: 0 0 0 2px var(--color-bg), 0 0 0 4px var(--color-text-main);
+}
+
+.selected-color-name {
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+    margin-top: 5px;
+}
+
+/* Why Kalakar */
+.why-kalakar {
+    background-color: var(--color-white);
+    border-top: 1px solid rgba(0,0,0,0.05);
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-md);
+    text-align: center;
+}
+
+.feature-title {
+    font-size: 1.5rem;
+    margin-bottom: var(--spacing-sm);
+    color: var(--color-text-main);
+}
+
+.feature-text {
+    color: var(--color-text-muted);
+    font-size: 0.95rem;
+}
+
+/* Product Details */
+.product-details {
+    background-color: var(--color-bg);
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-lg);
+    align-items: center;
+}
+
+.details-list {
+    margin-top: var(--spacing-md);
+}
+
+.details-list li {
+    margin-bottom: var(--spacing-sm);
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    padding-bottom: var(--spacing-xs);
+    display: flex;
+    justify-content: space-between;
+}
+
+.texture-box {
+    height: 400px;
+    background-color: #dcdcdc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #777;
+    font-family: var(--font-heading);
+    font-style: italic;
+}
+
+/* Social Proof */
+.social-proof {
+    background-color: var(--color-white);
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-lg);
+}
+
+.testimonial {
+    text-align: center;
+    padding: var(--spacing-md);
+    background-color: var(--color-bg);
+}
+
+.testimonial-text {
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    font-style: italic;
+    margin-bottom: var(--spacing-sm);
+    color: var(--color-text-main);
+}
+
+.testimonial-author {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--color-text-muted);
+}
+
+/* CTA Section */
+.cta-section {
+    background-color: var(--color-text-main);
+    color: var(--color-white);
+    padding: var(--spacing-xl) 0;
+}
+
+.cta-title {
+    color: var(--color-white);
+    font-size: 3rem;
+    margin-bottom: var(--spacing-sm);
+}
+
+.cta-text {
+    color: rgba(255,255,255,0.8);
+    margin-bottom: var(--spacing-md);
+    font-size: 1.2rem;
+}
+
+/* Footer */
+.footer {
+    background-color: #111;
+    color: #fff;
+    padding: var(--spacing-lg) 0 var(--spacing-md);
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-lg);
+}
+
+.footer-logo {
+    font-size: 1.5rem;
+    margin-bottom: var(--spacing-xs);
+    letter-spacing: 2px;
+}
+
+.footer-desc {
+    color: #888;
+    font-size: 0.9rem;
+}
+
+.footer-links h4, .footer-social h4 {
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: var(--spacing-sm);
+    color: #fff;
+}
+
+.footer-links ul li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-links a, .footer-social a {
+    color: #888;
+    font-size: 0.9rem;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.footer-links a:hover, .footer-social a:hover {
+    color: #fff;
+}
+
+.footer-bottom {
+    border-top: 1px solid #222;
+    padding-top: var(--spacing-md);
+    text-align: center;
+    color: #555;
+    font-size: 0.8rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .product-display, .details-grid, .features-grid, .testimonials-grid, .footer-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+    }
+    
+    .nav-links {
+        display: none; /* Simple hide for mobile for this MVP */
+    }
+    
+    .section {
+        padding: var(--spacing-lg) 0;
+    }
+}
